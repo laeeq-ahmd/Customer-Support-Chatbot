@@ -1,4 +1,4 @@
-# 🤖 Fake Customer Support Chatbot (Powered by Dify AI)
+# 🤖 FCustomer Support Chatbot (Powered by Dify AI)
 
 This repository contains the **knowledge base** used to power a customer support chatbot built with **[Dify AI](https://udify.app/chat/ISSGQuXEWMtoZ95v)**.
 
@@ -39,3 +39,4 @@ The chatbot simulates a professional e-commerce customer support assistant that 
    ```bash
    git clone https://github.com/<your-username>/Fake-Customer-Support-Chatbot.git
    cd Fake-Customer-Support-Chatbot
+
